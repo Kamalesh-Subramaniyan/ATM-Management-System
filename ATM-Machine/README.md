@@ -1,54 +1,80 @@
 # ATM Management System
 
-![GitHub last commit](https://img.shields.io/github/last-commit/rajyash1904/ATM-Machine.svg)![GitHub stars](https://img.shields.io/github/stars/rajyash1904/ATM-Machine.svg)
-![GitHub forks](https://img.shields.io/github/forks/rajyash1904/ATM-Machine.svg)![GitHub issues](https://img.shields.io/github/issues/rajyash1904/ATM-Machine.svg)
+## Overview
 
-## A functional ATM project written in Java
+ATM Management System is a Java-based console application that simulates the basic functionalities of an Automated Teller Machine (ATM). The application allows users to securely access their accounts and perform common banking operations.
 
-This project generates an automated teller machine (ATM) that stores the user's bank account, acount number, and password. With this ATM, users will be able to:
-* Make deposits
-* Withdraw money
-* View their account balance 
+## Features
 
----
+* User authentication using account number and PIN/password
+* Cash deposit functionality
+* Cash withdrawal functionality
+* Account balance inquiry
+* Menu-driven console interface
+* Object-Oriented Programming (OOP) implementation
+
+## Technologies Used
+
+* Java
+* OOP Concepts
+* Eclipse IDE
+
+## Project Structure
+
+```text
+ATM
+├── ATM.java
+├── Account.java
+└── OptionMenu.java
+```
+
 ## Installation
 
-### Dependencies
+### Prerequisites
 
-This project requires Java 8 or a later version to run
+* Java 8 or later
 
-### User Installation
+### Steps to Run
 
-To run the project:
-1. Clone the ATM-Machine repo to your local machine (forking first is recommended for contributors
-2. Make sure the ATM.java, Account.java, and OptionMenu.java files are stored in a single folder
-3. Use Java IDE (e.g. Eclipse ,InteliJ or NetBeans) to view these files
-4. You can also use commmand prompt (Windows) or terminal (Mac/Linux) and cd to the project directory to view them
-5. In command prompt or terminal run command : javac ATM.java
-6. After completion your folder will contain 3 .class files
-7. In command prompt/terminal run command: java ATM
+1. Clone the repository:
 
----
-## Visual
-After running the command in #7, you should see this interface:
+   ```bash
+   git clone <repository-url>
+   ```
 
-![ATM interface](https://user-images.githubusercontent.com/77065772/218245894-caabfd9b-3fa4-4833-81ba-07a2eadaf648.PNG)
+2. Navigate to the project directory.
 
----
-# For Developers
+3. Compile the source files:
 
-## Contribution Guidelines
+   ```bash
+   javac ATM.java
+   ```
 
-### Working on Issues
+4. Run the application:
 
-If you see an issue that has not been raised, create an issue first, and discuss the changes you want to make with the project's lead developers
+   ```bash
+   java ATM
+   ```
 
-### Writing Your First Pull Request
+## Functionalities
 
-First you'll want to fork ATM-Machine on Github
+* Deposit funds into an account
+* Withdraw funds from an account
+* Check current account balance
+* Secure account login
 
-Then create a branch for the issue you want to work on
+## Future Enhancements
 
-When finished, push from your branch, then use the "Compare and Pull request" button on Github to create a pull request
+* Transaction history
+* PIN change functionality
+* Database integration
+* Fund transfer between accounts
+* Graphical User Interface (GUI)
 
-Make sure to reference the issue your pull request addresses
+## Author
+
+Kamalesh Subramaniyan
+
+## License
+
+This project is intended for educational and learning purposes.
